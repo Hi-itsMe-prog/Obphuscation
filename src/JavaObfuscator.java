@@ -97,9 +97,8 @@ public class JavaObfuscator {
 
             System.out.println("  Замена класса: " + oldClassName + " -> " + newClassName);
 
-            // Замена имени класса в объявлении
+
             code = code.replace("public class " + oldClassName, "public class " + newClassName);
-            // Замена конструкторов
             code = code.replace(oldClassName + "(", newClassName + "(");
         }
 
